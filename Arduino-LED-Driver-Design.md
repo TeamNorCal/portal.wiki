@@ -32,5 +32,6 @@ The trick for transitioning, is to have an standard intermediate state, that tak
 - the next state to transition too
 - the start color of the new state
 - the time to get to the new state (optional could simple be standardized)
+
 The transition state performs a linear interpolation from the "current color" at the start of the transition, to the new color using the time/transition-time as a fraction. 
 That way the interrupted/ended old state transitions smoothly to the new state.
